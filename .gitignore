@@ -6,3 +6,5 @@ vendor
 
 # Claude Code
 .claude/
+
+.DS_Store
